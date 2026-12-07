@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Для тебя ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" id="hearts"></div>
+
+  <!-- ЭКРАН 1: Вопрос -->
+  <div class="screen active" id="screen-question">
+    <div class="card">
+      <h1>Вредінка 💭</h1>
+      <p class="subtitle">Ответь на один вопрос...</p>
+      <p class="question">Как называеться дождь? 🌧️</p>
+      <input type="text" id="answerInput" placeholder="Напиши свой ответ..." autocomplete="off">
+      <button id="submitBtn">Ответить ✨</button>
+      <p class="hint" id="hint"></p>
+    </div>
+  </div>
+
+  <!-- ЭКРАН 2: Открытка -->
+  <div class="screen" id="screen-result">
+    <div class="card result-card">
+      <h1>Правильно! Теперь мы вместе 💕</h1>
+      
+      <!-- Вот наш новый счетчик -->
+      <div class="days-counter">
+        Мы вместе уже <span id="daysCount">0</span> дней 💕
+      </div>
+
+      <div class="photo-frame">
+        <!-- Сюда вставь ссылку с ImgBB, если фото локально, оставь photo.jpg -->
+        <img src="https://i.postimg.cc/MGMd18H3/fed79838-8c5e-4a19-9550-f0e3ecaaf753.jpg" alt="Наша фотография" id="ourPhoto">
+      </div>
+      
+      <p class="love-text">
+        Ты — Мое солнышко в любую погоду.<br>
+        Спасибо, что ты рядом, Сонька.<br>
+        Спасибо, что появилась у меня в жизни, солнышко ❤️<br>
+        Я тебя очень Сильно люблю и никому не отдам  Соняшик-Маняшик. 💕
+      </p>
+      <button id="replayBtn">Ещё раз 🔄</button>
+    </div>
+  </div>
+
+  <audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
